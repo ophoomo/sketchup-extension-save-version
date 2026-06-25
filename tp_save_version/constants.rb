@@ -20,7 +20,7 @@ module THANAPHOOM
     # whose constant does not exist is silently omitted from VERSION_MAP.
     VERSION_KEYS = %w[
       3 4 5 6 7 8
-      2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024
+       2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026
     ].freeze
 
     # Maps each version string (e.g. "2021") to the corresponding

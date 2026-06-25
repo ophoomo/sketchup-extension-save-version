@@ -63,7 +63,7 @@ The version list is built dynamically at load time by checking which `Sketchup::
 
 Formats explicitly targeted:
 
-`3` `4` `5` `6` `7` `8` `2013` `2014` `2015` `2016` `2017` `2018` `2019` `2020` `2021` `2022` `2023` `2024`
+`3` `4` `5` `6` `7` `8` `2013` `2014` `2015` `2016` `2017` `2018` `2019` `2020` `2021` `2022` `2023` `2024` `2025` `2026`
 
 ## Contributing
 
